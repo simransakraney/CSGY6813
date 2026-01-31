@@ -1,0 +1,6 @@
+# Assignment 1
+def palindrome(word):
+    if word == word[::-1]:
+        return True
+    else:
+        return False
